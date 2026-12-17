@@ -12,6 +12,8 @@ plugging it into itself. One breath, turn on the last words, no setup.
 import os
 
 LINE = "My battery dies at 2pm because I charge my phone by plugging it into itself"
+# Gate: 1-200 chars of UTF-8 text, not only whitespace. LINE is 75 chars,
+# ASCII only, written with no trailing newline so the file is exactly 75 bytes.
 
 
 def main():
